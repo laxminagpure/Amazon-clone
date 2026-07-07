@@ -49,12 +49,5 @@ This project helped me practice:
 * Layout recreation
 * Git & GitHub Pages deployment
 
-## 📌 Note
 
-This project is created **only for educational and portfolio purposes**. It is a front-end UI clone of Amazon and is **not affiliated with or endorsed by Amazon**.
 
-## 👩‍💻 Author
-
-**Laxmi Nagpure**
-
-GitHub: https://github.com/laxminagpure
